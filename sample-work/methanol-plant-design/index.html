@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methanol Plant Design | Charles Woehr</title>
+<meta name="description" content="Methanol plant design memo: effect of syngas feed composition on conversion, recycle, and methanol production at 70 bar and 280 °C — CHE 210 Material Balances.">
+<meta property="og:title" content="Methanol Plant Design | Charles Woehr">
+<meta property="og:description" content="Methanol plant design memo: effect of syngas feed composition on conversion, recycle, and methanol production at 70 bar and 280 °C — CHE 210 Material Balances.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/styles.css">
+<script src="../../assets/nav.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site"><div class="bar">
+<a class="brand" href="../../">Charles Woehr</a>
+<button class="burger" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation menu">☰</button>
+<nav class="main" id="main-nav" aria-label="Main navigation"><ul><li><a href="../../">Home</a></li><li><a href="../../about-me/">About Me</a></li><li><a href="../../resume/">Resume</a></li><li class="has-sub"><a href="../../sample-work/" aria-current="page">Sample Work ▾</a><ul class="sub"><li><a href="../../sample-work/technical-description/">Technical Description</a></li><li><a href="../../sample-work/instruction-set/">Instruction Set</a></li><li><a href="../../sample-work/electrospinning-report/">Electrospinning Report</a></li><li><a href="../../sample-work/methanol-plant-design/">Methanol Plant Design</a></li></ul></li><li><a href="../../contact/">Contact</a></li></ul></nav>
+</div></header>
+<section class="hero"><h1>Methanol Plant Design Project Memo</h1></section>
+<main id="main"><div class="prose"><p class="eyebrow">CHE 210 | Material Balances</p>
+<h2>Reflection</h2>
+<p>This memo discusses my findings on the effects feed composition has on various aspects of a methanol production plant. The project itself involved designing an effective methanol production process and analyzing many factors of the system to understand how they are related or how they impact the overall success and specific configuration of the methanol plant.</p>
+<p>The results provided a lot of data to consider, so instead of presenting raw calculations only, I weighed the pros and cons of each potential option and made a reasonable recommendation for how the system should operate, while also presenting alternative options. The project as a whole gave me a lot of experience with designing systems, analyzing engineering data, and communicating results clearly, especially to non-technical audiences.</p>
+<div class="band">
+<p><strong>To:</strong> Dr. Hillsley</p>
+<p><strong>From:</strong> Charles Woehr</p>
+<p><strong>Date:</strong> December 5, 2025</p>
+<p><strong>Subject:</strong> Methanol Plant from Syngas Design Project - Deliverable 3</p>
+</div>
+<p>As per the request in the memo dated October 30, 2025, please find here the requested further analysis of methanol production from synthesis gas. Figure 1 is a process flow diagram, with stream numbers and stream components, of the process described. Stream 1 is the fresh feed, stream 2 is the reactor feed, stream 3 is the separator feed, stream 4 is the crude methanol, stream 5 is the gaseous separator output, stream 6 is the purge stream, and stream 7 is the recycle stream.</p>
+<figure><img src="https://sites.google.com/sitesv-images-rt/APXyLQeswxwRi-7Xd8IpK0bGb7B2GzGuJ3YycCgcJqRVyQF3_kQf6Lc1DRlloLB2ElCVYFQ8BfrzvbWym9JMYWXDv85zD0lCPnPgqrQ6wX-f5Qu-wIjdCg55ZI8dPImwsmfSiJTRJFh5-pZaOQdDIsyWnVQXXsHea9vigiJZzmDYC0dIzPN7jIF2bcFC0D8vqfufF_5ObO72Cmm1I8w1qZolnSRIwyidy4qqXFcP4upw=w1280" alt="Figure 1: process flow diagram of the methanol plant with labeled streams 1 through 7" loading="lazy" referrerpolicy="no-referrer"><figcaption>Figure 1: Process Flow Diagram with Labeled Streams</figcaption></figure>
+<p>For this deliverable, we are told that we will be operating at a pressure of 70 bar and a temperature of 280 °C from this point forward, so that the process proceeds quickly enough and isn't too costly. Since we are holding temperature and pressure constant, we will need to be adjusting the single pass conversion for the process to work properly. We are tasked with determining the effect of feed stream, or syngas, composition on several areas of interest. These areas of interest are the single pass conversion of the limiting reactant, overall conversion of the limiting reactant, the inert mole fraction of the recycle stream, the recycle stream molar flow rate, and the methanol product molar flow rate.</p>
+<p>To do this, I used my work from the previous deliverables and picked a recycle to purge ratio of 10 to operate at. With temperature set to 280 °C, pressure at 70 bar, and a recycle to purge ratio of 10, I was able to enter and change the feed stream composition, then use Solver to change the single pass conversion and observe how it affected the process details. I then manually entered the results in a table so that the effect of the feed stream composition used could be easily observed.</p>
+<h3>Syngas Feed Compositions</h3></div>
+<div class="tablewrap"><table><caption>Syngas Feed Compositions</caption>
+<thead><tr><th scope="col">Composition Type</th><th scope="col">H<sub>2</sub></th><th scope="col">CO</th><th scope="col">CO<sub>2</sub></th><th scope="col">N<sub>2</sub></th></tr></thead><tbody>
+<tr><td>Original</td><td>60%</td><td>30%</td><td>7%</td><td>3%</td></tr>
+<tr><td>High H<sub>2</sub></td><td>70%</td><td>20%</td><td>7%</td><td>3%</td></tr>
+<tr><td>High CO</td><td>50%</td><td>40%</td><td>7%</td><td>3%</td></tr></tbody></table></div>
+<div class="tablewrap"><table><caption>Limiting Reactants by Feed Composition</caption>
+<thead><tr><th scope="col">Composition Type</th><th scope="col">Limiting Reactant</th></tr></thead><tbody>
+<tr><td>High H<sub>2</sub></td><td>CO</td></tr>
+<tr><td>High CO</td><td>H<sub>2</sub></td></tr>
+<tr><td>Original Composition</td><td>Neither (Stoichiometric)</td></tr></tbody></table></div>
+<div class="prose"><h3>Results by Feed Composition</h3>
+<p>The tables below summarize how each syngas composition — the original composition, a high H<sub>2</sub> composition, and a high CO composition — affected each area of interest.</p></div>
+<div class="tablewrap"><table><caption>Table 1: Feed Stream Composition Effect on Single Pass Conversion of Limiting Reactant</caption>
+<thead><tr><th scope="col">Composition Type</th><th scope="col">Single-Pass Conversion (%)</th></tr></thead><tbody>
+<tr><td>Original</td><td>31.98</td></tr><tr><td>High H<sub>2</sub></td><td>64.87</td></tr><tr><td>High CO</td><td>19.62</td></tr></tbody></table></div>
+<div class="prose"><p>The high H<sub>2</sub> composition resulted in the highest single pass conversion, followed by the original composition, then by the high CO composition, which had the lowest single pass conversion.</p></div>
+<div class="tablewrap"><table><caption>Table 2: Feed Stream Composition Effect on Overall Conversion of Limiting Reactant</caption>
+<thead><tr><th scope="col">Composition Type</th><th scope="col">Overall Conversion (%)</th></tr></thead><tbody>
+<tr><td>Original</td><td>83.80</td></tr><tr><td>High H<sub>2</sub></td><td>95.31</td></tr><tr><td>High CO</td><td>87.16</td></tr></tbody></table></div>
+<div class="prose"><p>The high H<sub>2</sub> composition results in the highest overall conversion, followed by the high CO composition, then by the original composition, which has the lowest overall conversion.</p></div>
+<div class="tablewrap"><table><caption>Table 3: Feed Stream Composition Effect on Inert Mole Fraction of the Recycle Stream</caption>
+<thead><tr><th scope="col">Composition Type</th><th scope="col">Inert Mole Fraction</th></tr></thead><tbody>
+<tr><td>Original</td><td>0.4068</td></tr><tr><td>High H<sub>2</sub></td><td>0.2336</td></tr><tr><td>High CO</td><td>0.2888</td></tr></tbody></table></div>
+<div class="prose"><p>The original composition produced the highest inert mole fraction by far, and the high H<sub>2</sub> composition produced the lowest inert mole fraction.</p></div>
+<div class="tablewrap"><table><caption>Table 4: Feed Stream Composition Effect on Recycle Stream Molar Flow Rate</caption>
+<thead><tr><th scope="col">Composition Type</th><th scope="col">Recycle Flow Rate (mol/hr)</th></tr></thead><tbody>
+<tr><td>Original</td><td>245.84</td></tr><tr><td>High H<sub>2</sub></td><td>428.15</td></tr><tr><td>High CO</td><td>346.30</td></tr></tbody></table></div>
+<div class="prose"><p>The high H<sub>2</sub> composition had the highest molar flow rate, the high CO composition had the second highest molar flow rate, and the original composition had the lowest molar flow rate.</p></div>
+<div class="tablewrap"><table><caption>Table 5: Feed Stream Composition Effect on Methanol Product Molar Flow Rate</caption>
+<thead><tr><th scope="col">Composition Type</th><th scope="col">Methanol Flow Rate (mol/hr)</th></tr></thead><tbody>
+<tr><td>Original</td><td>25.14</td></tr><tr><td>High H<sub>2</sub></td><td>19.06</td></tr><tr><td>High CO</td><td>21.79</td></tr></tbody></table></div>
+<div class="prose"><p>The original composition resulted in the highest, the high CO composition resulted in the second highest, and the high H<sub>2</sub> composition resulted in the lowest molar flow rate for the methanol product stream.</p>
+<p>From the data above, we can see that each composition type affects the process differently, and there are a few conclusions we can draw about how the syngas composition affects certain aspects of the process.</p>
+<h3>Analysis</h3>
+<p>From the data above, we can see that each composition type affects the process differently, and there are a few conclusions we can draw about how the syngas composition affects certain aspects of the process.</p>
+<p>Overall, the original composition has a medium single pass conversion, a low overall conversion, a high inert mole fraction of the recycle stream, a low recycle stream flow rate, and a high methanol flow rate. The high H<sub>2</sub> composition has a high single pass conversion, a high overall conversion, a low inert mole fraction of the recycle stream, a high recycle stream flow rate, and a low methanol flow rate. The high CO composition has a low single pass conversion and a medium overall conversion, inert mole fraction of the recycle stream, recycle stream flow rate, and methanol flow rate.</p>
+<p>We can conclude that a syngas composition with a higher mole fraction of H<sub>2</sub> generally results in a higher single pass conversion and overall conversion of the limiting reactant for this process. We can also note that a syngas composition with about twice as much H<sub>2</sub> as CO will cause the process to have higher inert mole fractions of the recycle stream, higher methanol product molar flow rates, and lower recycle stream molar flow rates.</p>
+<h3>Recommendation</h3>
+<p>Based on these conclusions, I would probably recommend using a feed stream composition with higher amounts of H<sub>2</sub>, when using a recycle to purge ratio of 10, temperature of 280 °C, and pressure of 70 bar. I would suggest this because the high H<sub>2</sub> composition tested in this deliverable resulted in the lowest inert mole fraction and the highest single pass and overall conversion, which means that the process was more efficient. However, it did also produce the highest recycle stream flow rate and the lowest methanol product stream flow rate.</p>
+<p>If you were to decide to use the original composition for the feed stream for this process, you would get a higher methanol product stream flow rate and a lower recycle stream flow rate. But in doing this, you would also get lower single pass and overall conversions and a much higher inert mole fraction. Using the high CO composition would give you results that generally fall somewhere between the other two options.</p>
+<p><a class="btn alt" href="../">← Back to Sample Work</a></p></div></main>
+<footer class="site"><p class="name">Charles Woehr</p><p>Chemical Engineering | Penn State University</p><p>© 2026 Charles Woehr</p></footer>
+</body>
+</html>
