@@ -83,14 +83,14 @@ nav.main a:hover,nav.main a[aria-current="page"]{background:rgba(255,255,255,.15
 }
 .sub-toggle:hover{background:rgba(255,255,255,.15)}
 .has-sub.sub-open .sub-toggle{transform:rotate(180deg)}
-.sub{
+nav.main ul.sub{
   position:absolute;right:0;top:calc(100% + .35rem);
   background:#fff;border:1px solid var(--line);border-radius:13px;
   box-shadow:0 18px 44px rgba(16,38,61,.24);
   padding:.45rem;min-width:270px;
   display:none;flex-direction:column;
 }
-.has-sub.sub-open .sub{display:flex}
+nav.main .has-sub.sub-open ul.sub{display:flex}
 @media (hover:hover) and (pointer:fine){
   .has-sub:hover .sub{display:flex}
 }
@@ -275,7 +275,7 @@ footer.site .name{
     position:static;display:none;background:rgba(255,255,255,.08);
     border:0;box-shadow:none;margin:.15rem 0 .65rem 1rem;min-width:0;
   }
-  .has-sub.sub-open .sub{display:flex}
+  nav.main .has-sub.sub-open ul.sub{display:flex}
   nav.main .sub a{color:#fff}
   nav.main .sub a:hover{background:rgba(255,255,255,.14)}
 }
