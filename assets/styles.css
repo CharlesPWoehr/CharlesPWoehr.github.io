@@ -74,7 +74,15 @@ nav.main a{
   font-weight:500;
 }
 nav.main a:hover,nav.main a[aria-current="page"]{background:rgba(255,255,255,.15)}
-.has-sub{position:relative}
+.has-sub{position:relative;display:flex;align-items:center}
+.sub-toggle{
+  appearance:none;border:0;background:transparent;color:#fff;cursor:pointer;
+  min-width:36px;min-height:46px;margin-left:-.45rem;padding:.4rem .35rem;
+  border-radius:8px;font:inherit;font-size:.9rem;line-height:1;
+  transition:transform .18s ease,background .18s ease;
+}
+.sub-toggle:hover{background:rgba(255,255,255,.15)}
+.has-sub.sub-open .sub-toggle{transform:rotate(180deg)}
 .sub{
   position:absolute;right:0;top:calc(100% + .35rem);
   background:#fff;border:1px solid var(--line);border-radius:13px;
@@ -82,7 +90,10 @@ nav.main a:hover,nav.main a[aria-current="page"]{background:rgba(255,255,255,.15
   padding:.45rem;min-width:270px;
   display:none;flex-direction:column;
 }
-.has-sub:hover .sub,.has-sub:focus-within .sub{display:flex}
+.has-sub.sub-open .sub{display:flex}
+@media (hover:hover) and (pointer:fine){
+  .has-sub:hover .sub{display:flex}
+}
 nav.main .sub a{color:var(--navy);width:100%}
 nav.main .sub a:hover{background:var(--pale)}
 .burger{
@@ -257,10 +268,14 @@ footer.site .name{
   nav.main.open{display:block}
   nav.main ul{flex-direction:column;align-items:stretch;gap:.2rem}
   nav.main a{width:100%;padding:.75rem .9rem}
+  .has-sub{display:grid;grid-template-columns:minmax(0,1fr) 48px;align-items:center}
+  .sub-toggle{min-width:48px;min-height:48px;margin-left:0}
   .sub{
-    position:static;display:flex;background:rgba(255,255,255,.08);
+    grid-column:1/-1;
+    position:static;display:none;background:rgba(255,255,255,.08);
     border:0;box-shadow:none;margin:.15rem 0 .65rem 1rem;min-width:0;
   }
+  .has-sub.sub-open .sub{display:flex}
   nav.main .sub a{color:#fff}
   nav.main .sub a:hover{background:rgba(255,255,255,.14)}
 }
